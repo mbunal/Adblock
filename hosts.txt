@@ -20,3 +20,4 @@ metrics.icloud.com
 metrics.mzstatic.com
 api-adservices.apple.com
 weather-analytics-events.apple.com
+smetrics.samsung.com
