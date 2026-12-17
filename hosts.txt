@@ -21,3 +21,7 @@ metrics.mzstatic.com
 api-adservices.apple.com
 weather-analytics-events.apple.com
 smetrics.samsung.com
+adtago.s3.amazonaws.com
+analyticsengine.s3.amazonaws.com
+analytics.s3.amazonaws.com
+advice-ads.s3.amazonaws.com
